@@ -5,6 +5,9 @@
 -- Call Syntax  : @redo_by_day (days)
 -- Requirements : Access to the v$views.
 -- Last Modified: 11/10/2013
+-- Comment      : v$archived_log has an entry for each destination. If you write your 
+--                archived redo logs to two destinations, the redo will appear to be
+--                twice the size. You can filter duplicates out using the DEST_ID column.
 -- -----------------------------------------------------------------------------------
 
 SET VERIFY OFF
